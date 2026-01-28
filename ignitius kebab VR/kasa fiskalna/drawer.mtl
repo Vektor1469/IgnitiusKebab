@@ -1,4 +1,6 @@
 # Made in Blockbench 5.0.7
+newmtl m_28f67fc9-d973-9242-8bb3-8171891d80fe
+map_Kd texture-handle.png
 newmtl m_51d51b20-f68c-be7f-ec08-68b509b7e73e
 map_Kd texture.png
 newmtl none
