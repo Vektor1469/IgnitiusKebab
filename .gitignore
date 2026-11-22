@@ -1,0 +1,33 @@
+# Unreal Engine generated / cache folders (matches at any depth, e.g. IgnitiusKebab/ and IgnitiusKebab 5.8/)
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/Releases/
+**/StagedBuilds/
+
+# Visual Studio / Rider / IDE files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.user
+*.opensdf
+*.opendb
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcworkspace
+*.xcodeproj
+
+# Compiled / temp files
+*.pdb
+*.log
+*.dmp
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
