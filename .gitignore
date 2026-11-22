@@ -31,3 +31,6 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local scratch / raw 360 source photos
+temp/
